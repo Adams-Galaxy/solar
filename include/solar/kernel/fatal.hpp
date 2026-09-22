@@ -26,6 +26,8 @@ struct FatalError
     FatalReason reason{FatalReason::Unknown};
     unsigned int native_reason{};
     Status trigger_status{Status::Error};
+    std::uintptr_t program_counter{};
+    std::uintptr_t link_register{};
 };
 
 using FatalObserver = void (*)(const FatalError&);
