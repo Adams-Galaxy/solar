@@ -1,8 +1,0 @@
-#!/usr/bin/env python3
-"""Command-line entry point for the Solar interface compiler."""
-
-from solar_codegen.compiler import main
-
-
-if __name__ == "__main__":
-    raise SystemExit(main())

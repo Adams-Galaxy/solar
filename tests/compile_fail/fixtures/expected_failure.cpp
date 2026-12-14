@@ -1,1 +1,0 @@
-static_assert(false, "SOLAR_DIAGNOSTIC_EXPECTED_FAILURE");

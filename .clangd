@@ -1,8 +1,0 @@
-CompileFlags:
-  # This local, native database gives framework headers a host compilation
-  # context. Firmware translation units still use their Zephyr database.
-  CompilationDatabase: build/clangd
-  Add:
-    - -std=c++23
-  Remove:
-    - -std=c++20
